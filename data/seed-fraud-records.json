@@ -1,0 +1,186 @@
+[
+  {
+    "id": "10000000-0000-4000-8000-000000000001",
+    "phone_number": "+91 98765 12001",
+    "upi_id": "verifycase01@okicici",
+    "shared_ip_block": "103.82.44.0/24",
+    "shared_bank": "Axis Bank",
+    "reported_count": 31,
+    "risk_level": "high",
+    "linked_to": [
+      "10000000-0000-4000-8000-000000000002",
+      "10000000-0000-4000-8000-000000000006"
+    ]
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000002",
+    "phone_number": "+91 98765 12002",
+    "upi_id": "mumbaicourt.help@paytm",
+    "shared_ip_block": "103.82.44.0/24",
+    "shared_bank": "Axis Bank",
+    "reported_count": 28,
+    "risk_level": "high",
+    "linked_to": [
+      "10000000-0000-4000-8000-000000000001",
+      "10000000-0000-4000-8000-000000000003"
+    ]
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000003",
+    "phone_number": "+91 98765 12003",
+    "upi_id": "parcelclearance@oksbi",
+    "shared_ip_block": "103.82.44.0/24",
+    "shared_bank": "Kotak Mahindra Bank",
+    "reported_count": 19,
+    "risk_level": "high",
+    "linked_to": [
+      "10000000-0000-4000-8000-000000000002",
+      "10000000-0000-4000-8000-000000000007"
+    ]
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000004",
+    "phone_number": "+91 98765 12004",
+    "upi_id": "rapidprofit9@ybl",
+    "shared_ip_block": "45.118.160.0/24",
+    "shared_bank": "HDFC Bank",
+    "reported_count": 24,
+    "risk_level": "high",
+    "linked_to": [
+      "10000000-0000-4000-8000-000000000005",
+      "10000000-0000-4000-8000-000000000008"
+    ]
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000005",
+    "phone_number": "+91 98765 12005",
+    "upi_id": "stockmentor.pro@okaxis",
+    "shared_ip_block": "45.118.160.0/24",
+    "shared_bank": "HDFC Bank",
+    "reported_count": 21,
+    "risk_level": "high",
+    "linked_to": [
+      "10000000-0000-4000-8000-000000000004",
+      "10000000-0000-4000-8000-000000000009"
+    ]
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000006",
+    "phone_number": "+91 98765 12006",
+    "upi_id": "aadhar-kyc-now@upi",
+    "shared_ip_block": "103.82.44.0/24",
+    "shared_bank": "Axis Bank",
+    "reported_count": 17,
+    "risk_level": "medium",
+    "linked_to": [
+      "10000000-0000-4000-8000-000000000001",
+      "10000000-0000-4000-8000-000000000010"
+    ]
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000007",
+    "phone_number": "+91 98765 12007",
+    "upi_id": "customsfee.del@okhdfcbank",
+    "shared_ip_block": "103.82.44.0/24",
+    "shared_bank": "Kotak Mahindra Bank",
+    "reported_count": 15,
+    "risk_level": "medium",
+    "linked_to": ["10000000-0000-4000-8000-000000000003"]
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000008",
+    "phone_number": "+91 98765 12008",
+    "upi_id": "ipoallotmentfast@ybl",
+    "shared_ip_block": "45.118.160.0/24",
+    "shared_bank": "HDFC Bank",
+    "reported_count": 18,
+    "risk_level": "medium",
+    "linked_to": ["10000000-0000-4000-8000-000000000004"]
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000009",
+    "phone_number": "+91 98765 12009",
+    "upi_id": "crypto-desk-india@paytm",
+    "shared_ip_block": "45.118.160.0/24",
+    "shared_bank": "ICICI Bank",
+    "reported_count": 16,
+    "risk_level": "medium",
+    "linked_to": ["10000000-0000-4000-8000-000000000005"]
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000010",
+    "phone_number": "+91 98765 12010",
+    "upi_id": "simblock-help@oksbi",
+    "shared_ip_block": "117.207.12.0/24",
+    "shared_bank": "State Bank of India",
+    "reported_count": 12,
+    "risk_level": "medium",
+    "linked_to": ["10000000-0000-4000-8000-000000000006"]
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000011",
+    "phone_number": "+91 98765 12011",
+    "upi_id": "jobdeposit.hr@okaxis",
+    "shared_ip_block": "117.207.12.0/24",
+    "shared_bank": "State Bank of India",
+    "reported_count": 11,
+    "risk_level": "medium",
+    "linked_to": [
+      "10000000-0000-4000-8000-000000000010",
+      "10000000-0000-4000-8000-000000000012"
+    ]
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000012",
+    "phone_number": "+91 98765 12012",
+    "upi_id": "trainingkitfee@ybl",
+    "shared_ip_block": "117.207.12.0/24",
+    "shared_bank": "IndusInd Bank",
+    "reported_count": 9,
+    "risk_level": "low",
+    "linked_to": ["10000000-0000-4000-8000-000000000011"]
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000013",
+    "phone_number": "+91 98765 12013",
+    "upi_id": "electricbill-now@upi",
+    "shared_ip_block": "49.36.210.0/24",
+    "shared_bank": "Punjab National Bank",
+    "reported_count": 8,
+    "risk_level": "low",
+    "linked_to": ["10000000-0000-4000-8000-000000000014"]
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000014",
+    "phone_number": "+91 98765 12014",
+    "upi_id": "rewardclaim-24@paytm",
+    "shared_ip_block": "49.36.210.0/24",
+    "shared_bank": "Punjab National Bank",
+    "reported_count": 7,
+    "risk_level": "low",
+    "linked_to": ["10000000-0000-4000-8000-000000000013"]
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000015",
+    "phone_number": "+91 98765 12015",
+    "upi_id": "refunddesk.rbi@okicici",
+    "shared_ip_block": "49.36.210.0/24",
+    "shared_bank": "ICICI Bank",
+    "reported_count": 14,
+    "risk_level": "medium",
+    "linked_to": ["10000000-0000-4000-8000-000000000009"]
+  },
+  {
+    "id": "10000000-0000-4000-8000-000000000016",
+    "phone_number": "+91 98765 12016",
+    "upi_id": "couriercase-legal@oksbi",
+    "shared_ip_block": "103.82.44.0/24",
+    "shared_bank": "Kotak Mahindra Bank",
+    "reported_count": 23,
+    "risk_level": "high",
+    "linked_to": [
+      "10000000-0000-4000-8000-000000000003",
+      "10000000-0000-4000-8000-000000000007"
+    ]
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "20000000-0000-4000-8000-000000000001",
+    "location_name": "Dwarka, Delhi",
+    "latitude": 28.5921,
+    "longitude": 77.046,
+    "incident_type": "digital_arrest",
+    "severity": "high",
+    "reported_date": "2026-01-12"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000002",
+    "location_name": "Whitefield, Bengaluru",
+    "latitude": 12.9698,
+    "longitude": 77.75,
+    "incident_type": "investment_scam",
+    "severity": "high",
+    "reported_date": "2026-01-18"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000003",
+    "location_name": "Andheri East, Mumbai",
+    "latitude": 19.1155,
+    "longitude": 72.8727,
+    "incident_type": "upi_fraud",
+    "severity": "medium",
+    "reported_date": "2026-02-02"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000004",
+    "location_name": "Salt Lake, Kolkata",
+    "latitude": 22.5867,
+    "longitude": 88.4171,
+    "incident_type": "digital_arrest",
+    "severity": "high",
+    "reported_date": "2026-02-07"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000005",
+    "location_name": "Gachibowli, Hyderabad",
+    "latitude": 17.4401,
+    "longitude": 78.3489,
+    "incident_type": "investment_scam",
+    "severity": "high",
+    "reported_date": "2026-02-11"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000006",
+    "location_name": "T Nagar, Chennai",
+    "latitude": 13.0418,
+    "longitude": 80.2341,
+    "incident_type": "upi_fraud",
+    "severity": "medium",
+    "reported_date": "2026-02-19"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000007",
+    "location_name": "Koregaon Park, Pune",
+    "latitude": 18.5362,
+    "longitude": 73.8938,
+    "incident_type": "counterfeit",
+    "severity": "low",
+    "reported_date": "2026-03-03"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000008",
+    "location_name": "Vaishali Nagar, Jaipur",
+    "latitude": 26.9124,
+    "longitude": 75.7433,
+    "incident_type": "digital_arrest",
+    "severity": "medium",
+    "reported_date": "2026-03-07"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000009",
+    "location_name": "SG Highway, Ahmedabad",
+    "latitude": 23.0707,
+    "longitude": 72.517,
+    "incident_type": "investment_scam",
+    "severity": "medium",
+    "reported_date": "2026-03-15"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000010",
+    "location_name": "Sector 62, Noida",
+    "latitude": 28.6271,
+    "longitude": 77.3732,
+    "incident_type": "upi_fraud",
+    "severity": "high",
+    "reported_date": "2026-03-19"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000011",
+    "location_name": "Bistupur, Jamshedpur",
+    "latitude": 22.7875,
+    "longitude": 86.1847,
+    "incident_type": "counterfeit",
+    "severity": "medium",
+    "reported_date": "2026-04-01"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000012",
+    "location_name": "Civil Lines, Lucknow",
+    "latitude": 26.8467,
+    "longitude": 80.9462,
+    "incident_type": "digital_arrest",
+    "severity": "high",
+    "reported_date": "2026-04-10"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000013",
+    "location_name": "Panampilly Nagar, Kochi",
+    "latitude": 9.9667,
+    "longitude": 76.2999,
+    "incident_type": "upi_fraud",
+    "severity": "low",
+    "reported_date": "2026-04-16"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000014",
+    "location_name": "Banjara Hills, Hyderabad",
+    "latitude": 17.4126,
+    "longitude": 78.4483,
+    "incident_type": "investment_scam",
+    "severity": "high",
+    "reported_date": "2026-04-23"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000015",
+    "location_name": "Lalpur, Ranchi",
+    "latitude": 23.3706,
+    "longitude": 85.3257,
+    "incident_type": "counterfeit",
+    "severity": "low",
+    "reported_date": "2026-05-05"
+  },
+  {
+    "id": "20000000-0000-4000-8000-000000000016",
+    "location_name": "Hinjewadi, Pune",
+    "latitude": 18.5913,
+    "longitude": 73.7389,
+    "incident_type": "investment_scam",
+    "severity": "medium",
+    "reported_date": "2026-05-14"
+  }
+]

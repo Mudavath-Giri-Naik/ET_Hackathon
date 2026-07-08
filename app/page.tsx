@@ -1,65 +1,105 @@
-import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight, Bot, Gauge, Map, Network, ShieldCheck } from "lucide-react";
+import { buttonClassName } from "@/components/ui/Button";
+
+const features = [
+  {
+    title: "Scam Risk Classifier",
+    copy: "Analyze call transcripts, SMS, and WhatsApp messages before a payment is made.",
+    icon: Gauge,
+  },
+  {
+    title: "Fraud Network Graph",
+    copy: "Cluster phone numbers, UPI IDs, banks, and IP blocks into inspectable networks.",
+    icon: Network,
+  },
+  {
+    title: "Citizen Fraud Shield",
+    copy: "A multilingual assistant that tells citizens what to do in the moment.",
+    icon: Bot,
+  },
+  {
+    title: "Geospatial Crime Map",
+    copy: "Map mock incident hotspots across India with severity and incident filters.",
+    icon: Map,
+  },
+];
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
+    <main className="min-h-screen">
+      <section className="mx-auto grid min-h-[92vh] w-full max-w-7xl items-center gap-10 px-6 py-16 lg:grid-cols-[1.05fr_.95fr]">
+        <div>
+          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-cyan-300/20 bg-cyan-300/10 px-3 py-1 text-sm font-medium text-cyan-100">
+            <ShieldCheck className="size-4" />
+            Built for ET AI Hackathon 2026
+          </div>
+          <h1 className="max-w-4xl text-4xl font-bold tracking-tight text-white md:text-6xl">
+            India lost Rs 22,495 crore to cyber fraud in 2025. We are stopping it
+            before the money moves.
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
+            A digital public safety intelligence platform for real-time scam
+            risk analysis, linked fraud networks, citizen guidance, and
+            geospatial cybercrime visibility.
           </p>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link href="/login" className={buttonClassName({ size: "lg" })}>
+              Launch Platform
+              <ArrowRight className="size-4" />
+            </Link>
+            <Link
+              href="/dashboard"
+              className={buttonClassName({ variant: "secondary", size: "lg" })}
+            >
+              View Dashboard
+            </Link>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="grid gap-4 rounded-lg border border-white/10 bg-white/[0.05] p-4">
+          <div className="rounded-lg bg-black/30 p-5">
+            <p className="text-sm font-medium text-slate-400">Live risk simulation</p>
+            <div className="mt-4 grid gap-3">
+              {[
+                ["Digital arrest call", "92", "Critical"],
+                ["KYC update SMS", "74", "High"],
+                ["Verified bank alert", "12", "Safe"],
+              ].map(([label, score, status]) => (
+                <div
+                  key={label}
+                  className="flex items-center justify-between rounded-md border border-white/10 bg-white/[0.04] p-3"
+                >
+                  <span className="text-sm text-slate-200">{label}</span>
+                  <span className="font-bold text-cyan-200">
+                    {score}/100 {status}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="grid grid-cols-2 gap-3">
+            {features.map((feature) => {
+              const Icon = feature.icon;
+              return (
+                <article
+                  key={feature.title}
+                  className="rounded-lg border border-white/10 bg-black/20 p-4"
+                >
+                  <Icon className="mb-3 size-5 text-cyan-200" />
+                  <h2 className="font-semibold text-white">{feature.title}</h2>
+                  <p className="mt-2 text-sm leading-6 text-slate-400">
+                    {feature.copy}
+                  </p>
+                </article>
+              );
+            })}
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+      <footer className="border-t border-white/10 px-6 py-6 text-center text-sm text-slate-400">
+        Built for ET AI Hackathon 2026 - Problem Statement: Digital Public Safety
+      </footer>
+    </main>
   );
 }
